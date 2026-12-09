@@ -1,4 +1,4 @@
-# retroachievementsassistant
+# RetroAchievements Assistant
 Find achievement candidates for RetroAchievements sets by watching a game's RAM.
 
 Drop a ROM on the window. RA Assistant runs it in a RetroArch (libretro) core, records how the system RAM changes while the game runs, and proposes achievement ideas — each with ready-to-edit RAScript (for RATools) and the raw RetroAchievements condition format.
